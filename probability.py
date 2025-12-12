@@ -5,7 +5,7 @@ import numpy as Numpy
 def roll(m, n):
     total = 0
     for i in range(m):
-        rolled = randrange(1, n)
+        rolled = randrange(1, n+1)
         print("Rolled:", rolled)
         total += rolled
     return total
@@ -14,7 +14,7 @@ def roll(m, n):
 def multiple_dice_roll(m, n, k):
     total = 0
     for i in range(m * k):
-        rolled = randrange(1, n)
+        rolled = randrange(1, n+1)
         print("Rolled:", rolled)
         total += rolled
     return total
